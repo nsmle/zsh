@@ -14,6 +14,7 @@ alias gpga="gpg-agent --daemon --use-standard-socket"
 alias ggh="git log --graph --oneline --decorate"
 alias catcp="cat_copy $@"
 
-alias ssh='ssh -F "$USERHOME/.ssh/config"'
-alias scp='scp -F "$USERHOME/.ssh/config"'
-alias sftp='sftp -F "$USERHOME/.ssh/config"'
+alias gpg='ssh -F "$USERHOME/.gnupg"'
+alias ssh='ssh -F "$USERHOME/.ssh"'
+alias scp='scp -F "$USERHOME/.ssh"'
+alias sftp='sftp -F "$USERHOME/.ssh"'
