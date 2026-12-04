@@ -13,8 +13,3 @@ alias gpgax="gpg --armor --export"
 alias gpga="gpg-agent --daemon --use-standard-socket"
 alias ggh="git log --graph --oneline --decorate"
 alias catcp="cat_copy $@"
-
-alias gpg='gpg -F "$USERHOME/.gnupg"'
-alias ssh='ssh -F "$USERHOME/.ssh"'
-alias scp='scp -F "$USERHOME/.ssh"'
-alias sftp='sftp -F "$USERHOME/.ssh"'
